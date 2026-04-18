@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculadora">
+        <div class="display">
+            <div id="expressao">7+3×5</div>
+            <div id="resultado">22</div>
+        </div>
+       <div class="botoes">
+    <button class="btn-especial" onclick="limpar()">C</button>
+    <button class="btn-especial">±</button>
+    <button class="btn-especial">%</button>
+    <button class="btn-operador" onclick="digitar('/')">÷</button>
+
+    <button onclick="digitar('7')">7</button>
+    <button onclick="digitar('8')">8</button>
+    <button onclick="digitar('9')">9</button>
+    <button class="btn-operador" onclick="digitar('*')">×</button>
+
+    <button onclick="digitar('4')">4</button>
+    <button onclick="digitar('5')">5</button>
+    <button onclick="digitar('6')">6</button>
+    <button class="btn-operador" onclick="digitar('-')">-</button>
+
+    <button onclick="digitar('1')">1</button>
+    <button onclick="digitar('2')">2</button>
+    <button onclick="digitar('3')">3</button>
+    <button class="btn-operador" onclick="digitar('+')">+</button>
+
+    <button onclick="digitar('0')" style="grid-column: span 2;">0</button>
+    <button onclick="digitar('.')">.</button>
+    <button class="btn-igual" onclick="calcular()">=</button>
+</div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
