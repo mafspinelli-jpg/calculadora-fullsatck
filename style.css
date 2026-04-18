@@ -62,18 +62,15 @@ button:active {
     transform: scale(0.95);
 }
 
-/* Botões especiais (C, %, ±) */
 .btn-especial {
     background: rgba(255, 255, 255, 0.15);
 }
 
-/* Operadores */
 .btn-operador {
     background: linear-gradient(135deg, #7b2ff7, #f107a3);
     color: white;
 }
 
-/* Igual */
 .btn-igual {
     background: linear-gradient(135deg, #00c6ff, #0072ff);
     font-weight: bold;
